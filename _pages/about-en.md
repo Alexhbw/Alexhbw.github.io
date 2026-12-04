@@ -132,7 +132,7 @@ I conducted research on redundant robotic arm kinematics and Deep Reinforcement 
 <span class='anchor' id='-gzsx'></span>
 
 # 💻 Work and Internship Experience
-- *2026.07.06 - 2026.08.15*, **The Chinese University of Hong Kong, Shenzhen**, Shenzhen [[Certificate of Completion]](recources/practise/cuhksz.png) 
+- *2026.07.06 - 2026.08.15*, **The Chinese University of Hong Kong, Shenzhen**, Shenzhen [[Certificate of Completion]](recources/practise/cuhksz.png)  
   Position: Summer Research Intern at the Intelligent Micro-Robot Laboratory  
   Main Work: Research on intelligent control systems for micro-nanorobots
 
