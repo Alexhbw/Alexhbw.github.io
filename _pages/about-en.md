@@ -16,11 +16,12 @@ author: en
 <span class='anchor' id='about-me'></span>
 
 # 📖 About Me
-Hello 👋! I am Hao Bowen, a junior student from Suzhou, Jiangsu Province, studying at Chongqing University's National Elite Institute of Engineering, Class 2023 Mingyue Innovation & Technology Experimental Class, a probationary member of the CCP, and Merit Student of Chongqing University. My comprehensive evaluation ranking is 2nd in grade with a total GPA of `3.61 (87.67/100)`; I have received `6 national-level awards`, `9 provincial-level awards`, and `13 school-level awards` in two years, and won First-Class Comprehensive Scholarship once and the Second-Class Comprehensive Scholarship twice. Currently serving as Vice Chairman of the Science and Technology Association of the National Elite Institute of Engineering and a teaching assistant for the "Human Factors Engineering" and "Fundamentals of Robotics" courses for the 2024-level Mingyue Innovation Lab.
+Hello 👋! I am Hao Bowen, a senior student from Suzhou, Jiangsu Province, studying at Chongqing University's National Elite Institute of Engineering, Class 2023 Mingyue Innovation & Technology Experimental Class.
+As an Outstanding CYLC Member and Merit Student of Chongqing University, I ranked second in my cohort in the annual comprehensive evaluation, with an overall average score of `87.674/100` and a GPA of `3.61/4.0`. Over the past three years, I have secured `6 national-level awards`, `9 provincial/municipal-level awards`, and `13 university-level awards` in various robotics competitions. I was awarded the `National Scholarship for Undergraduates` for the 2025–2026 academic year, together with multiple first-class and second-class `comprehensive scholarships`. I have served as Vice President of the Association for Science and Technology of the National College of Outstanding Engineers and worked as a teaching assistant for the 2024 Mingyue Science and Innovation Experimental Class for the "Fundamentals of Robotics", "Integrated Mathematics and Physics", and "Ergonomics".
 
-Since enrollment, I have accumulated 226 hours of volunteer service, actively participated in technological innovation and social practice. I led teams to receive `national-level excellent project completion` in undergraduate innovation and entrepreneurship projects, `served as a student teaching assistant for four courses`, participated in `two summer social practices` and `four internships`. I have interned at The Chinese University of Hong Kong, Shenzhen, Shenzhen Innovation Academy, Mingyuehu Innovation and Industrial Base, and Xbotics Embodied Intelligence Community. I excel in both academic performance and work ability.
+Since enrollment, I have accumulated 232 hours of volunteer service, actively participated in technological innovation and social practice. I led teams to receive `national-level excellent project completion` in undergraduate innovation and entrepreneurship projects, `served as a student teaching assistant for four courses`, participated in `two summer social practices` and `four internships`. I have interned at The Chinese University of Hong Kong, Shenzhen, Shenzhen Innovation Academy, Mingyuehu Innovation and Industrial Base, and Xbotics Embodied Intelligence Community. I excel in both academic performance and work ability.
 
-Currently researching redundant robotic arm kinematics and Deep Reinforcement Learning at Chongqing University's Embodied Intelligence Laboratory. The "Chanpao Breathing" team, which I am a core member of, has passed the `RMB 500,000 staged funding approval` from Mingyuehu International Smart Industrial Innovation Base. I will participate in one semester of exchange learning at `Singapore University of Technology and Design` starting in September 2026 [[Certificate of State Sponsored Overseas Study]](recources/project/certificate.pdf) [[Study Plan ]](recources/project/%e5%ad%a6%e4%b9%a0%e8%ae%a1%e5%88%92%ef%bc%88%e8%8b%b1%e6%96%87%e7%89%88%ef%bc%89.pdf).
+I conducted research on redundant robotic arm kinematics and Deep Reinforcement Learning at Chongqing University's Embodied Intelligence Laboratory. The "Wearable air management device" team, which I am a core member of, has passed the `RMB 500,000 staged funding approval` from Mingyuehu International Smart Industrial Innovation Base. I have qualified for the Chinese Government Scholarship (CSC) Program and its financial support, and started a one-semester exchange program at the Singapore University of Technology and Design in September 2026. [[Certificate of State Sponsored Overseas Study]](recources/project/certificate.pdf) [[Study Plan ]](recources/project/%e5%ad%a6%e4%b9%a0%e8%ae%a1%e5%88%92%ef%bc%88%e8%8b%b1%e6%96%87%e7%89%88%ef%bc%89.pdf).
 
 ## My Personal Skills Include:
 - Mechanical Modeling (Fusion360, Solidworks, Machining, Assembly, etc.)
@@ -48,6 +49,7 @@ Currently researching redundant robotic arm kinematics and Deep Reinforcement Le
 - Automatic Control Theory, Micro-circuit Design, Human Factors Engineering, Mathematical Integrated Design, Linear Algebra, Probability and Mathematical Statistics, Engineering Principles, Engineering Design, Quantitative Engineering Design Methods, Robotics Fundamentals, Nature and Design, Product Design, Programming, Personalized Practice
 
 ### Personalized Practice:
+- Spring 2026 (2026.2~2026.6) [[Report]](/recources/gxhsj/Report3B.pdf) [[Defense]](/recources/gxhsj/PPT3B.pptx)
 - Fall 2025 (2025.9~2026.2) [[Report]](/recources/gxhsj/Report3A.pdf) [[Defense]](/recources/gxhsj/PPT3A.pptx)
 - Spring 2025 (2025.2~2025.6) [[Report]](/recources/gxhsj/Report2B.pdf) [[Defense]](/recources/gxhsj/PPT2B.pptx)
 - Fall 2024 (2024.9~2025.1) [[Report]](/recources/gxhsj/Report2A.pdf) [[Defense]](/recources/gxhsj/PPT2A.pptx)
@@ -82,11 +84,14 @@ Currently researching redundant robotic arm kinematics and Deep Reinforcement Le
 - ...
 
 ### Student Leadership Awards
+- *2026.12* `National Scholarship for Undergraduates` (2025–2026 Academic Year)
 - *2025.11* Chongqing University `Merit Student`
 - *2025.07* Chongqing University `Outstanding Teaching Assistant Award`
 - *2025.03* Chongqing University Excellent Student Comprehensive Quality Evaluation `Second-class Scholarship`
 - *2025.09* Chongqing University Excellent Student Comprehensive Quality Evaluation `Second-class Scholarship`
 - *2026.03* Chongqing University Excellent Student Comprehensive Quality Evaluation `First-class Scholarship`
+- *2026.06* Chongqing University `Outstanding Teaching Assistant Award`
+- *2026.10* Chongqing University Excellent Student Comprehensive Quality Evaluation `Third-class Scholarship`
 - ...
 
 ### Other Awards
@@ -127,9 +132,9 @@ Currently researching redundant robotic arm kinematics and Deep Reinforcement Le
 <span class='anchor' id='-gzsx'></span>
 
 # 💻 Work and Internship Experience
-- *2026.07.06 - 2026.08.15*, **The Chinese University of Hong Kong, Shenzhen**, Shenzhen  
+- *2026.07.06 - 2026.08.15*, **The Chinese University of Hong Kong, Shenzhen**, Shenzhen [[Certificate of Completion]](recources/practise/cuhksz.png) 
   Position: Summer Research Intern at the Intelligent Micro-Robot Laboratory  
-  Main Work: Research on medical robots and magnetically-controlled micro-nano robot swarm applications
+  Main Work: Research on intelligent control systems for micro-nanorobots
 
 - *2025.09.01 - 2025.12.01*, **Xbotics Embodied Intelligence Community**, Hangzhou [[Internship Certificate]](recources/practise/XBotics%e5%ae%9e%e4%b9%a0%e8%af%81%e6%98%8e.jpg) [[Community Official Website]](https://xbotics-embodied.site/)  
   Position: Embodied Intelligence Intern  
@@ -459,28 +464,3 @@ Currently researching redundant robotic arm kinematics and Deep Reinforcement Le
 </div>
 </div>
 
----
-
-<div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
-  <div markdown="1" style="flex:1; min-width:0; overflow-wrap: break-word;">
-
-## 🚁 UAV Safe Flight Control and Formal Verification Based on Crazyflie 2.1 – Engineering Numerical Analysis Course Project
-
-**Project Overview**: A stability region analysis and formal verification system for ODE initial value problem numerical methods, developed on a micro-UAV platform
-
-**Main Responsibilities**:
-- **Multi-Physics Modeling and Numerical Computation**: Derived a complete 12-dimensional nonlinear rigid-body dynamics model; implemented 5 classical explicit/implicit ODE numerical solvers with high performance using C++ and Eigen3.
-- **Swarm Formation and Potential Field Obstacle Avoidance**: Extended the system to an N×12-dimensional multi-agent vectorized architecture, realizing dynamic 3D formation coordination among multiple UAVs; developed an active obstacle avoidance algorithm incorporating smooth cubic potential fields, velocity damping braking, and tangential detour guidance.
-- **Real-Time Monitoring and Adaptive Closed-Loop Control**: Built a four-dimensional safety monitor with an embedded lightweight online interval reachable set approximation analysis module, enabling per-step formal state checking of multi-dimensional safety conditions and worst-case collision warning; designed an online adaptive safety controller with a three-tier progressive active protection closed-loop mechanism.
-- **Counterexample Mining and Formal Boundedness Proof**: Built an automated full-factorial parameter sweep experimental framework and a critical step-size binary search algorithm to quantitatively mine safety boundary counterexamples; leveraged CORA to prove the absolute safety bound of multi-UAV relative error tubes through relative state-space projection geometry.
-
-**Related Materials**:
-[[Technical Document]](recources/project/crazyflie/report.pdf) [[PPT]](https://www.canva.cn/design/DAHIEOinb0w/QmjbCJq-0J5sLvi4VwgRLQ/edit)
-
-</div>
-<div style="display: flex; align-items: center; justify-content: center;">
-
-<img src="/recources/pictures/crazyflie.png" alt="Crazyflie 2.1" style="max-width:350px; height:auto; margin: 0 auto; border-radius: 8px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
-
-</div>
-</div>
