@@ -81,17 +81,19 @@ I conducted research on redundant robotic arm kinematics and Deep Reinforcement 
 - *2024.11* 2024 Chongqing University Physics Academic Competition (CUPT)  `School First Prize`
 - *2025.05* 2025 Chongqing University Intelligent Car Competition Miniature Electromagnetic Group  `School Second Prize`
 - *2025.05* 2025 Chongqing University "Dream Soaring in the Sky" Aircraft Design Innovation Competition  `School Second Prize`
+- *2025.03* 2025 MATLAB/Simulink Robotics Simulation Competition `School Third Prize`
 - ...
 
 ### Student Leadership Awards
 - *2026.12* `National Scholarship for Undergraduates` (2025–2026 Academic Year)
 - *2025.11* Chongqing University `Merit Student`
-- *2025.07* Chongqing University `Outstanding Teaching Assistant Award`
+- *2026.03* Chongqing University Excellent Student Comprehensive Quality Evaluation `First-class Scholarship`
 - *2025.03* Chongqing University Excellent Student Comprehensive Quality Evaluation `Second-class Scholarship`
 - *2025.09* Chongqing University Excellent Student Comprehensive Quality Evaluation `Second-class Scholarship`
-- *2026.03* Chongqing University Excellent Student Comprehensive Quality Evaluation `First-class Scholarship`
-- *2026.06* Chongqing University `Outstanding Teaching Assistant Award`
 - *2026.10* Chongqing University Excellent Student Comprehensive Quality Evaluation `Third-class Scholarship`
+- *2025.09* Chongqing University `Outstanding Communist Youth League Member`
+- *2025.07* Chongqing University `Outstanding Teaching Assistant Award`
+- *2026.06* Chongqing University `Outstanding Teaching Assistant Award`
 - ...
 
 ### Other Awards
